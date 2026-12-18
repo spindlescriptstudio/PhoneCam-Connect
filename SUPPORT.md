@@ -1,39 +1,39 @@
 # Support
 
+We maintain PhoneCam Connect as an independent project. Use this page to install the app, report issues and share device results.
+
 ## Get help
 
-- [Report a bug or request a feature](https://github.com/spindlescriptstudio/PhoneCam-Connect/issues)
-- Check [installation guidance](INSTALLATION.md), [release notes](CHANGELOG.md) and [security guidance](SECURITY.md).
-
-Compatibility and reliability information is still growing. Results vary with phone model, Android version, connection method, power and operating conditions.
+- Follow [INSTALLATION.md](INSTALLATION.md) and the notes attached to the release you are installing.
+- Check [CHANGELOG.md](CHANGELOG.md) for release-specific changes.
+- For a bug, feature request or compatibility result, open an issue in [GitHub Issues](https://github.com/spindlescriptstudio/PhoneCam-Connect/issues).
 
 ## Frequently asked questions
 
 ### Is PhoneCam Connect free?
 
-Yes. Core camera functionality is free. Voluntary contributions are optional and do not buy extra functionality or preferential support.
+Yes. Core camera features are free. Contributions are optional and do not buy extra features or preferential support.
 
-### Which devices are supported?
+### Which Android versions and phones can I use?
 
-Compatibility varies. Include the exact phone model and Android version when reporting a result.
+The app requires Android 8.0 (API 26) or later. Camera, sensor, Wi-Fi, Bluetooth and recording capabilities vary by phone. We are building a device compatibility record; include the exact phone model and Android version when sharing results.
 
-### How do I install or update it?
+### How do I install or update the app?
 
-Follow [INSTALLATION.md](INSTALLATION.md) and the instructions attached to the specific release. Download APKs only from the official Releases page.
+Follow [INSTALLATION.md](INSTALLATION.md) and download APKs only from the [official Releases page](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases). Do not uninstall an existing copy to work around an update error; check the release notes first.
 
-### Where do recordings go?
+### Where are recordings stored?
 
-Recordings are stored locally on the device. Back up important recordings before updates, uninstalling or device resets.
+Recordings are stored locally on the camera phone. A paired viewer receives only the content shared through its permissions. Back up important recordings before updating, uninstalling or resetting a phone.
 
 ## Report a device result
 
-Include the PhoneCam Connect version, Android version, manufacturer and model, camera/viewer role, connection method tested, whether recording worked, and observed battery or heat behavior. Say whether the issue is reproducible.
+Include the PhoneCam Connect version, Android version, phone manufacturer and exact model, camera or viewer role, connection method, and what happened during recording or playback. Add battery and heat observations and say whether you can reproduce the issue.
 
-Do not upload footage, pairing information, credentials, serial numbers, IMEI numbers, precise locations, personal information or unredacted diagnostic logs.
+Please do not include footage, pairing information, credentials, serial numbers, IMEI numbers, precise locations, personal information or unredacted diagnostic logs.
 
 ## Voluntary contributions
 
-PhoneCam Connect is independently developed. Contributions help fund continued development, device compatibility testing, maintenance and possible Google Play distribution. Contributions do not purchase additional functionality or preferential support.
+We develop PhoneCam Connect independently. Contributions help pay for continued development, device compatibility testing, maintenance and possible Google Play distribution. Core camera functionality remains free; contributions do not buy additional functionality or preferential support.
 
-[**Donate with PayPal**](https://www.paypal.com/donate/?hosted_button_id=CL8KFAZWRSYSW)
-
+[Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=CL8KFAZWRSYSW)
