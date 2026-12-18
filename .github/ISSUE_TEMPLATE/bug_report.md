@@ -1,25 +1,32 @@
 ---
 name: Bug report
-about: Report a reproducible PhoneCam Connect problem
+about: Help us reproduce a PhoneCam Connect problem
 title: "[Bug]: "
 labels: bug
 assignees: ""
 ---
 
-**Privacy reminder:** Do not share footage, pairing information, credentials, serial numbers, IMEI numbers, precise locations, personal information or unredacted diagnostic logs.
+Please do not post footage, pairing information, credentials, serial numbers, IMEI numbers, precise locations, personal information or unredacted diagnostic logs.
 
 ### App version
+
 ### Android version
+
 ### Phone manufacturer and model
+
 ### Camera or viewer role
+
 ### Connection method
+
 ### Steps to reproduce
-1.
-2.
-3.
 
 ### Expected behavior
+
 ### Actual behavior
-### Relevant error messages (redact private data)
-### Is the issue reproducible?
+
+### Relevant error messages
+Redact private data before posting.
+
+### Can you reproduce the issue?
+
 ### Additional context
