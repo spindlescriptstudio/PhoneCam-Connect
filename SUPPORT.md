@@ -5,25 +5,25 @@
 - [Report a bug or request a feature](https://github.com/spindlescriptstudio/PhoneCam-Connect/issues)
 - Check [installation guidance](INSTALLATION.md), [release notes](CHANGELOG.md) and [security guidance](SECURITY.md).
 
-No public APK release is available yet. Compatibility and reliability information will be added as builds are verified.
+Compatibility and reliability information is still growing. Results vary with phone model, Android version, connection method, power and operating conditions.
 
 ## Frequently asked questions
 
 ### Is PhoneCam Connect free?
 
-The project is described as freeware. Voluntary contributions, if enabled, are optional and do not buy extra functionality or preferential support.
+Yes. Core camera functionality is free. Voluntary contributions are optional and do not buy extra functionality or preferential support.
 
 ### Which devices are supported?
 
-A verified compatibility list is not available yet. Please include the exact phone model and Android version when reporting a result.
+Compatibility varies. Include the exact phone model and Android version when reporting a result.
 
 ### How do I install or update it?
 
-Follow [INSTALLATION.md](INSTALLATION.md) and the instructions attached to the specific release. Do not install unofficial copies.
+Follow [INSTALLATION.md](INSTALLATION.md) and the instructions attached to the specific release. Download APKs only from the official Releases page.
 
 ### Where do recordings go?
 
-The current app's storage and retention behavior needs developer verification. Back up important recordings before updates, uninstalling or device resets.
+Recordings are stored locally on the device. Back up important recordings before updates, uninstalling or device resets.
 
 ## Report a device result
 
@@ -33,4 +33,7 @@ Do not upload footage, pairing information, credentials, serial numbers, IMEI nu
 
 ## Voluntary contributions
 
-Contribution information will be added after the public PayPal identity is reviewed. Contributions will remain optional and do not purchase additional functionality or preferential support.
+PhoneCam Connect is independently developed. Contributions help fund continued development, device compatibility testing, maintenance and possible Google Play distribution. Contributions do not purchase additional functionality or preferential support.
+
+[**Donate with PayPal**](https://www.paypal.com/donate/?hosted_button_id=CL8KFAZWRSYSW)
+
