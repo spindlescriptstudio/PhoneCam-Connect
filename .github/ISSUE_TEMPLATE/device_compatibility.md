@@ -1,23 +1,33 @@
 ---
 name: Device compatibility report
-about: Share a PhoneCam Connect result for a specific Android device
+about: Tell us how PhoneCam Connect works on a specific Android phone
 title: "[Device]: "
 labels: compatibility
 assignees: ""
 ---
 
-**Privacy reminder:** Do not share footage, pairing information, credentials, serial numbers, IMEI numbers, precise locations, personal information or unredacted diagnostic logs.
+Please do not post footage, pairing information, credentials, serial numbers, IMEI numbers, precise locations, personal information or unredacted diagnostic logs.
 
-### Phone manufacturer
-### Exact phone model
+### Phone manufacturer and exact model
+
 Do not include serial numbers or IMEI numbers.
+
 ### Android version
+
 ### PhoneCam Connect version
-### Camera functionality tested
-### Viewer functionality tested
+
+### Camera features tested
+
+### Viewer features tested
+
 ### Connection methods tested
-### Recording behavior
-### Battery consumption observations
-### Overheating observations
-### General usability
+
+### Recording and playback results
+
+### Battery use
+
+### Heat or thermal behavior
+
+### Usability notes
+
 ### Additional context
