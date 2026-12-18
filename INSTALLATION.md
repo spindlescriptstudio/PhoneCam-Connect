@@ -1,21 +1,19 @@
 # Installation
 
-No public APK is available yet. When a release is published, use the official [PhoneCam Connect Releases page](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases/latest) and follow its release-specific notes.
+PhoneCam Connect 0.19.2 is available from our [official GitHub Releases page](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases). It requires Android 8.0 (API 26) or later.
 
-## Install an APK
+## Install the APK
 
-1. Visit the official Releases page and choose a release compatible with your device.
-2. Download the APK attached to that release. Check the filename and compare the published SHA-256 checksum, if provided.
-3. Open the downloaded APK from your browser's downloads or file manager.
-4. If Android asks to allow installs from that specific source, review the request and allow it only if you trust the APK and source.
-5. Complete Android's installation prompts, then open PhoneCam Connect.
-6. Review each permission request and grant only those needed for the functions you intend to use.
-7. If you no longer need the install permission, turn it off for that browser or file manager in Android settings.
+1. Open the [v0.19.2 release](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases/tag/v0.19.2) and download PhoneCam-Connect-0.19.2.apk.
+2. Compare the APK's SHA-256 value with the SHA256SUMS.txt file attached to that release.
+3. Open the downloaded APK from Downloads or your file manager.
+4. If Android asks to allow installs from that source, review the request and allow it only for this trusted download.
+5. Complete Android's installation prompts, open PhoneCam Connect, and grant only the permissions needed for the features you plan to use.
 
-The exact screens vary by Android version, manufacturer and region. Do not disable Google Play Protect or bypass Android security warnings.
+The exact prompts vary by Android version and phone manufacturer. Keep Google Play Protect and Android security protections enabled.
 
-## Updates and local files
+## Updates and recordings
 
-To install an update over an existing copy, the new APK must use the same application signing key and a compatible package identity. If Android rejects an update, stop and check the official release notes; do not uninstall blindly.
+To install an update over an existing copy, Android requires the same application identity and signing key. If Android rejects an update, stop and check the release notes; don't uninstall the existing app as a workaround.
 
-Uninstalling the app or changing devices may remove locally stored recordings and settings. Back up recordings you want to keep before updating, uninstalling or resetting a phone.
+Recordings are stored locally. Copy clips you want to keep before updating, uninstalling, changing phones or resetting a device. These actions can remove local recordings and settings.
