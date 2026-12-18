@@ -1,29 +1,37 @@
 # Privacy
 
-PhoneCam Connect is designed for private, on-device processing and local recording. It does not require a compulsory app account or cloud video storage subscription. Offline operation is supported where the device and selected connection mode allow it.
+We built PhoneCam Connect for local camera use. The app does not require an account or a cloud video-storage subscription. Recordings stay on the camera phone unless you share or export them.
 
-Some optional features use external services. PayPal contributions open PayPal. Equipment recommendations may link to retailers, which may receive normal web request information and may attribute purchases through affiliate links. These services have their own privacy terms.
+## Camera, microphone and recordings
 
-## Camera and recordings
+PhoneCam Connect uses the camera for live viewing, snapshots and recording. Optional microphone features support live audio, push-to-talk and audio in saved video. Camera and audio processing run on the phone.
 
-The app uses the phone's camera for live viewing and recording. Video processing and recording are designed to take place on the device, with recordings stored locally. No developer-hosted video storage is required.
+When you pair a viewer and enable sharing, the app sends live video, clips or audio to that authorized viewer over the connection you choose. Internet viewing is experimental and depends on its network route and services. PhoneCam Connect does not require developer-hosted video storage.
 
-Back up recordings you want to keep. Android permission controls can be managed in system settings. Do not post sensitive footage in public issues.
+Back up recordings you want to keep. Do not post private footage in public issues.
 
-## Sensors, location and connectivity
+## Location and sensors
 
-PhoneCam Connect can use available phone sensor information for supported use cases, including GPS and movement information where available. Sensor availability varies by device.
+You can enable GPS and other available phone sensors for supported recording, viewing and reporting features. Location requires Android permission and the corresponding app setting. When you enable sharing for a paired viewer, the app may send the sensor or location information covered by that viewer's permissions.
 
-The app uses local connectivity for camera viewing and related functions. Offline operation depends on the feature and connection method. Optional PayPal and retailer links require internet access.
+Sensor availability and accuracy vary by phone. Review the permissions requested by Android and grant only those needed for the features you use.
 
-## Details that vary by device or build
+## Connections
 
-Exact Android permission prompts and sensor availability depend on the app version, Android version and device. Review permission requests and grant only what you need. Paired-device information and diagnostic data handling may vary with the selected functions; do not share credentials, pairing details or unredacted logs publicly.
+PhoneCam Connect can connect phones through shared Wi-Fi, a phone-created hotspot, Wi-Fi Direct or Bluetooth. These local connections can work without internet when the phones support them. Optional internet viewing uses network services required for the selected route and is marked experimental.
 
-## Data retention and user control
+Pair only phones and viewers you trust. Revoke viewer access when it is no longer needed. See the [README](README.md) for connection options and viewer permissions.
 
-Video recordings are stored locally under the app's storage behavior and Android version. Users control recordings through the app and the device's storage tools. Uninstalling the app or resetting a phone may delete locally stored recordings and settings. Back up important files first.
+## External links
+
+PayPal contributions open PayPal. Optional equipment links open third-party retailers. Those services receive normal web request information and may attribute purchases through affiliate links. Their privacy policies apply when you use their sites.
+
+## Storage and control
+
+The app stores recordings and settings on the device. Manage clips through the app and Android storage tools. Uninstalling the app or resetting the phone can remove local recordings and settings; back up important files first.
+
+Diagnostic logs can include device and connection details. Redact them before sharing. Never post pairing codes, credentials, precise locations, serial numbers, IMEI numbers or private footage in a public issue.
 
 ## Contact
 
-For security reports, use GitHub's private vulnerability reporting option on this repository. Public support is provided through [GitHub Issues](https://github.com/spindlescriptstudio/PhoneCam-Connect/issues). Do not post private contact details or sensitive records in an issue.
+For security issues, use GitHub's private vulnerability reporting option when it is available. For ordinary support, contact us through [GitHub Issues](https://github.com/spindlescriptstudio/PhoneCam-Connect/issues). Do not include private records in a public issue.
