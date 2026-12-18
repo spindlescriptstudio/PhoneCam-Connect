@@ -10,7 +10,7 @@ PhoneCam Connect is a free Android application that turns compatible smartphones
 
 **Latest version: 0.19.2 · Released 18 December 2026**
 
-- [Download PhoneCam-Connect-v0.19.2.apk](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases/download/v0.19.2/PhoneCam-Connect-v0.19.2.apk)
+- [Download PhoneCam-Connect-v0.19.2.apk]([https://github.com/spindlescriptstudio/PhoneCam-Connect/releases/download/v0.19.2/PhoneCam-Connect-v0.19.2.apk](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases/latest))
 - [All releases and release notes](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases)
 - [SHA-256 checksum](https://github.com/spindlescriptstudio/PhoneCam-Connect/releases/download/v0.19.2/SHA256SUMS.txt)
 - APK size: 11,432,943 bytes
