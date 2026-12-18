@@ -1,15 +1,19 @@
 ---
 name: Feature request
-about: Suggest a use case or capability
+about: Tell us what you want PhoneCam Connect to do
 title: "[Feature]: "
 labels: enhancement
 assignees: ""
 ---
 
-**Privacy reminder:** Do not include recordings, pairing information, credentials, serial numbers, IMEI numbers, precise locations or personal information.
+Please do not include recordings, pairing information, credentials, serial numbers, IMEI numbers, precise locations or personal information.
 
 ### Intended use case
-### Problem this would address
+
+### Problem to solve
+
 ### Proposed functionality
-### Suggested behavior
+
+### How should it work?
+
 ### Additional context
